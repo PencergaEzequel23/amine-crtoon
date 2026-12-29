@@ -1,0 +1,19 @@
+R001 Pixar OpenUSD https://github.com/PixarAnimationStudios/OpenUSD
+R002 Pixar OpenSubdiv https://github.com/PixarAnimationStudios/OpenSubdiv
+R017 OpenToonz https://github.com/opentoonz/opentoonz
+R019 Synfig https://github.com/synfig/synfig
+R020 Pencil2D https://github.com/pencil2d/pencil
+R022 VTracer https://github.com/visioncortex/vtracer
+R032 Goo Engine https://github.com/dillongoostudios/goo-engine
+R033 Malt https://github.com/bnpr/Malt
+R043 ozz-animation https://github.com/guillaumeblanc/ozz-animation
+R044 Mesh2Motion app https://github.com/Mesh2Motion/mesh2motion-app
+R056 Villevite https://github.com/burghain/villevite
+R064 OpenTimelineIO https://github.com/AcademySoftwareFoundation/OpenTimelineIO
+R065 OpenColorIO https://github.com/AcademySoftwareFoundation/OpenColorIO
+R066 OpenImageIO https://github.com/AcademySoftwareFoundation/OpenImageIO
+R067 OpenEXR https://github.com/AcademySoftwareFoundation/openexr
+R092 Infinigen https://github.com/princeton-vl/infinigen
+R095 Graphite https://github.com/GraphiteEditor/Graphite
+17 repositories; retained text cap 1024 MiB. Clones and database can require more disk space. Inspect all licenses before reuse.
+Dry run only. Add --execute to acquire sources.

@@ -1,0 +1,186 @@
+{
+  "fps": 24,
+  "frames": 144,
+  "shots": [
+    {
+      "id": "A",
+      "start": 0,
+      "end": 48,
+      "transition": "establish",
+      "beat": "Child approaches and presents letter; mother notices",
+      "camera_reason": "Establish both actors and letter in the same room",
+      "state_in": {
+        "location": "home_kitchen_A",
+        "cast": {
+          "mother": "mother_01_blue",
+          "child": "child_01_ochre"
+        },
+        "props": {
+          "letter": "child.right_hand",
+          "cup": "mother.left_hand"
+        }
+      },
+      "state_out": {
+        "location": "home_kitchen_A",
+        "cast": {
+          "mother": "mother_01_blue",
+          "child": "child_01_ochre"
+        },
+        "props": {
+          "letter": "child.right_hand",
+          "cup": "mother.left_hand"
+        }
+      },
+      "events": []
+    },
+    {
+      "id": "B",
+      "start": 48,
+      "end": 96,
+      "transition": "cut",
+      "beat": "Mother reaches, accepts letter, child releases",
+      "camera_reason": "Show fingers and object contact from an oblique medium shot",
+      "state_in": {
+        "location": "home_kitchen_A",
+        "cast": {
+          "mother": "mother_01_blue",
+          "child": "child_01_ochre"
+        },
+        "props": {
+          "letter": "child.right_hand",
+          "cup": "mother.left_hand"
+        }
+      },
+      "state_out": {
+        "location": "home_kitchen_A",
+        "cast": {
+          "mother": "mother_01_blue",
+          "child": "child_01_ochre"
+        },
+        "props": {
+          "letter": "mother.right_hand",
+          "cup": "mother.left_hand"
+        }
+      },
+      "events": [
+        {
+          "frame": 75,
+          "key": "props",
+          "before": {
+            "letter": "child.right_hand",
+            "cup": "mother.left_hand"
+          },
+          "after": {
+            "letter": "mother.right_hand",
+            "cup": "mother.left_hand"
+          },
+          "reason": "Grip transfer at planned hand contact"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "start": 96,
+      "end": 144,
+      "transition": "cut",
+      "beat": "Mother looks at child and softens expression",
+      "camera_reason": "Reaction shot resolves the offer",
+      "state_in": {
+        "location": "home_kitchen_A",
+        "cast": {
+          "mother": "mother_01_blue",
+          "child": "child_01_ochre"
+        },
+        "props": {
+          "letter": "mother.right_hand",
+          "cup": "mother.left_hand"
+        }
+      },
+      "state_out": {
+        "location": "home_kitchen_A",
+        "cast": {
+          "mother": "mother_01_blue",
+          "child": "child_01_ochre"
+        },
+        "props": {
+          "letter": "mother.right_hand",
+          "cup": "mother.left_hand"
+        }
+      },
+      "events": []
+    }
+  ],
+  "tracks": [
+    {
+      "id": "mother.reach",
+      "keys": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 54,
+          "value": 0
+        },
+        {
+          "frame": 75,
+          "value": 1
+        },
+        {
+          "frame": 85,
+          "value": 1
+        },
+        {
+          "frame": 95,
+          "value": 0.3
+        },
+        {
+          "frame": 143,
+          "value": 0.3
+        }
+      ],
+      "allowed_motion": [
+        {
+          "start": 54,
+          "end": 76,
+          "reason": "Reach toward envelope"
+        },
+        {
+          "start": 85,
+          "end": 96,
+          "reason": "Bring envelope toward chest"
+        }
+      ]
+    },
+    {
+      "id": "child.planted_foot",
+      "keys": [
+        {
+          "frame": 0,
+          "value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "frame": 143,
+          "value": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "allowed_motion": []
+    }
+  ],
+  "holds": [
+    {
+      "track": "child.planted_foot",
+      "start": 0,
+      "end": 144,
+      "tolerance": 0.0
+    }
+  ]
+}

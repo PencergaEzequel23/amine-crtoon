@@ -1,0 +1,40 @@
+test_budget (test_research_tools.CorpusTests.test_budget) ... ok
+test_chunk_bounds (test_research_tools.CorpusTests.test_chunk_bounds) ... ok
+test_index_query (test_research_tools.CorpusTests.test_index_query) ... ok
+test_license_required (test_research_tools.CorpusTests.test_license_required) ... ok
+test_preserve_license_and_code (test_research_tools.CorpusTests.test_preserve_license_and_code) ... ok
+test_url_filter (test_research_tools.CorpusTests.test_url_filter) ... ok
+test_bad_cut (test_research_tools.GateTests.test_bad_cut) ... ok
+test_nonfinite (test_research_tools.GateTests.test_nonfinite) ... ok
+test_reset (test_research_tools.GateTests.test_reset) ... ok
+test_sampled_wiggle (test_research_tools.GateTests.test_sampled_wiggle) ... ok
+test_teleport (test_research_tools.GateTests.test_teleport) ... ok
+test_unauthorized_motion (test_research_tools.GateTests.test_unauthorized_motion) ... ok
+test_unclosed_cutaway (test_research_tools.GateTests.test_unclosed_cutaway) ... ok
+test_valid (test_research_tools.GateTests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.013s
+
+OK
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    "No evaluated rig samples; metadata only. Not a rendered performance test."
+  ]
+}
+Indexed 47 passages
+
+--- ENGINE-DESIGN.md:65-75 ---
+
+## 6. Detailed environment system
+
+Use true scene coordinates and reusable modular architecture. Infinigen / Infinigen Indoors show a composable procedural approach: furniture, fixtures, natural geometry, materials and layout constraints. It is not inherently a cartoon renderer, and it can be computationally expensive. Start with an authored room that respects doors, walkways, seat heights and floor planes; then use procedural generators selectively for prop variety. Cache resulting geometry; stylize its material and silhouettes after layout, not by flattening the set. Villevite offers road graph-based city generation. BuildingNodes provides repeatable facade grammar. Review license and asset dependencies, scale, collision, topology and texture memory. Seed variation once per location; do not randomize every frame. Use regional plausibility (e.g. local house fittings, furniture, street objects) only from verified/user-authorized references. Design foreground, middle ground and far distance. Use contact shadows below every resting object, realistic support, intentional negative space, clustered props and believable wear. Details must serve the story and camera; don't scatter props randomly to make a scene look busy.
+
+World schema: structural modules (wall, floor, ceiling, doorway, window), furniture with support and footprint, fixture/service graph, props on surfaces, window/outdoor visibility, lighting sources, background layers, collision meshes and actor paths. For interiors use navigation and clearance constraints. For a street use road lanes, sidewalks, signage, vehicle wheel paths, building setbacks, tree instances. Build at real scale, with named origin. Make a camera test for each key angle, including reverse angle. A 2.5D plate may use the 3D layout as a perspective scaffold; project painted layers and preserve occlusion. Use painted skies, distance haze, layered vegetation, subtle surface patina, not generic gray cubes.
+
+## 7. Look development: finished art, not a shader demo
+
+Goo Engine and Malt are actual NPR systems. Pixar's stylization breakdown illustrates controlling outlines, hatching and surface effects with render-pass data and artistic choices; the commercial RenderMan product is not the default backend. Use Blender Eevee or Cycles for baseline. Build a stylized material with artist-picked diffuse bands or soft ramp, warm/cool separation, specular treatment by material, controlled rim, ambient contact shadows. Face shading needs special treatment: use face-local axes or artist-authored shadow maps, not random hard shadows across the nose. Design hair as coherent clumps and highlight bands. Fabric needs folds at elbows, shoulders, waist and seat contact; derive geometry or use hand-authored corrective shapes. Hand gestures need believable finger positions and thumb opposition. Use paintable normal/detail layers where geometry is too costly.
+

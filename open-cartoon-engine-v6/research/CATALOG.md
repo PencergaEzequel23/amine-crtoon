@@ -1,0 +1,102 @@
+# Source map
+
+Reviewed means source page/search extract was inspected in this turn, not repo cloned or code tested. Candidate means additional lead requiring verification. Downloaded sources: none from third parties in this environment.
+
+- **R001 [Pixar OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD)** — Persistent scene descriptions, asset variants, referenced sets and animation layers. source reviewed. Upstream TOST; inspect file-level notices.
+- **R002 [Pixar OpenSubdiv](https://github.com/PixarAnimationStudios/OpenSubdiv)** — Smooth subdivision surfaces for deforming characters. source reviewed. Inspect current upstream TOST and notices.
+- **R003 [Pixar technology libraries](https://www.pixar.com/technology-libraries)** — Map actual studio research and released technology. source reviewed. Reference only.
+- **R004 [Blender Studio Vault](https://studio.blender.org/vault/)** — Study shot files, lighting, rigs, assets, layout; access and license vary. source reviewed. Manual access and per-project terms.
+- **R005 [Blender Studio animation workflow](https://studio.blender.org/tools/artist-guide/shot-production/animation)** — Match blocking, rig updates, handoffs and shot checks. source reviewed. Reference only.
+- **R006 [Blender Studio design principles](https://studio.blender.org/tools/overview/design-principles)** — Asset and shot separation, versioning, editorial handoff. source reviewed. Reference only.
+- **R007 [Blender Studio production file breakdown](https://studio.blender.org/blog/exploring-production-files/)** — Hair guide meshes, linked shots, grease pencil FX, motion blur. source reviewed. Reference only.
+- **R008 [Morevna Project](https://morevnaproject.org/)** — Open animated film source archives; learn real anime pipelines. source reviewed. Check each film and soundtrack license.
+- **R009 [Morevna open anime demo](https://morevnaproject.org/anime/demo/)** — Download editable visual production files; inspect timing, layers and assets. source reviewed. Visual sources CC BY 3.0 per page; music excluded.
+- **R010 [Morevna software](https://morevnaproject.org/software/)** — Map their actual animation toolchain. source reviewed. Reference only.
+- **R011 [Pepper and Carrot](https://www.peppercarrot.com/go/about/index.html)** — Layered illustration source and painting conventions. source reviewed. Artwork attribution and individual source terms.
+- **R012 [Krita Morevna case study](https://krita.org/en/posts/2022/two-new-episodes-of-pepper-carrot-motion-comic-by-the-morevna-project/)** — Painted assets, frame animation, motion comic workflow. source reviewed. Reference only.
+- **R013 [Disney Animation open source](https://github.com/wdas)** — Studio libraries for expressions, particles, textures. source reviewed. Per-repository terms; organization link only.
+- **R014 [Blender Studio Tools](https://github.com/blender/blender-studio-tools)** — Production asset libraries and shot organization. candidate; verify. Verify repository and license.
+- **R015 [CGWire Kitsu](https://github.com/cgwire/kitsu)** — Production task and asset tracking. candidate; verify. Verify upstream.
+- **R016 [RenderChan](https://github.com/morevnaproject/RenderChan)** — Dependency-based render scheduling. candidate; verify. Verify upstream.
+- **R017 [OpenToonz](https://github.com/opentoonz/opentoonz)** — X-sheets, ink/paint, compositing, deformation and animation tools. source reviewed. Modified BSD for much of project; bundled components differ.
+- **R018 [OpenToonz site](https://opentoonz.github.io/e/)** — Studio Ghibli-derived tool history and official resources. source reviewed. Reference only.
+- **R019 [Synfig](https://github.com/synfig/synfig)** — Vector morphs, bones, spline timing. source reviewed. GPLv3; retain notices.
+- **R020 [Pencil2D](https://github.com/pencil2d/pencil)** — Hand-drawn exposure and raster/vector editing. source reviewed. Verify license at pinned commit.
+- **R021 [Krita](https://github.com/KDE/krita)** — Painting, layered art, frame-by-frame animation. candidate; verify. Check GPL and asset terms.
+- **R022 [VTracer](https://github.com/visioncortex/vtracer)** — Convert authorized raster art to editable SVG contours. source reviewed. Inspect code license, preserve input artwork license.
+- **R023 [libigl](https://github.com/libigl/libigl)** — Mesh deformation, skinning, harmonic coordinates. candidate; verify. Check core and optional modules.
+- **R024 [libigl deformation tutorial](https://libigl.github.io/libigl/tutorial/)** — BBW, direct delta mush, deformation constraints. source reviewed. Reference only.
+- **R025 [Potrace](https://potrace.sourceforge.net/)** — Monochrome contour tracing. candidate; verify. Check GPL and distribution terms.
+- **R026 [Paper.js](https://github.com/paperjs/paper.js)** — Bezier curves and vector editing. candidate; verify. Verify upstream.
+- **R027 [SVG specification](https://www.w3.org/TR/SVG2/)** — Interchange semantics and paths. candidate; verify. Reference only.
+- **R028 [CairoSVG](https://github.com/Kozea/CairoSVG)** — Offline SVG rasterization. candidate; verify. Verify upstream.
+- **R029 [Lottie web](https://github.com/airbnb/lottie-web)** — Reusable vector animation runtime; not full cinema engine. candidate; verify. Verify upstream.
+- **R030 [Skia](https://github.com/google/skia)** — Path rendering and raster compositing. candidate; verify. Check third-party notices.
+- **R031 [Blender](https://github.com/blender/blender)** — Main authoring, rendering, modeling, simulation tool. candidate; verify. GPL; check source and bundled licenses.
+- **R032 [Goo Engine](https://github.com/dillongoostudios/goo-engine)** — NPR anime shading and studio-specific Eevee extensions. source reviewed. Blender-derived GPL; per-file terms.
+- **R033 [Malt](https://github.com/bnpr/Malt)** — Programmable stylized rendering pipeline. source reviewed. Verify license and renderer compatibility.
+- **R034 [RyShade](https://github.com/Foos-Blender-Archive/RyShade)** — Stylized character shader techniques. source reviewed. Inspect license before adoption.
+- **R035 [NPR PBR experiments](https://github.com/LZJU-1/NPR-PBR)** — Face shadow SDF, material ramps, rim and outlines. source reviewed. Research only until license verified.
+- **R036 [MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX)** — Portable material graphs. candidate; verify. Verify upstream.
+- **R037 [Disney Ptex](https://github.com/wdas/ptex)** — Per-face texture mapping. candidate; verify. Verify upstream.
+- **R038 [Disney SeExpr](https://github.com/wdas/SeExpr)** — Artist-controlled expressions and procedural texture ideas. candidate; verify. Verify upstream.
+- **R039 [Godot](https://github.com/godotengine/godot)** — Real-time scenes, animation trees, offline capture. candidate; verify. Verify upstream.
+- **R040 [Three.js](https://github.com/mrdoob/three.js)** — Web local preview, glTF animation. candidate; verify. Verify upstream.
+- **R041 [glTF](https://github.com/KhronosGroup/glTF)** — Portable rigged assets, morph targets and animations. candidate; verify. Verify code/spec and sample licenses.
+- **R042 [Blender brushstroke tools](https://extensions.blender.org/add-ons/brushstroke-tools/)** — Painterly NPR surface treatment. candidate; verify. Check extension license and Blender version.
+- **R043 [ozz-animation](https://github.com/guillaumeblanc/ozz-animation)** — Runtime skeletal sampling and blending. source reviewed. MIT per upstream; verify commit.
+- **R044 [Mesh2Motion app](https://github.com/Mesh2Motion/mesh2motion-app)** — Auto-rig interface, skeleton and authored clips. source reviewed. MIT code and CC0 art per project; verify each file.
+- **R045 [Mesh2Motion source assets](https://github.com/Mesh2Motion/mesh2motion-assets)** — Editable rigs, source Blender animations, actual authored movement. source reviewed. CC0 claim by parent project; review repo license and imported mocap.
+- **R046 [Motion Matching](https://github.com/orangeduck/Motion-Matching)** — Select transitions by joint and trajectory features. source reviewed. MIT code; data CC BY-NC-ND, do not auto-fetch dataset.
+- **R047 [LaFAN1](https://github.com/ubisoft/ubisoft-laforge-animation-dataset)** — Study motion in-betweening research. source reviewed. CC BY-NC-ND data; manual review only.
+- **R048 [Quaternius](https://quaternius.com/)** — Reusable stylized models and animation packs. candidate; verify. Confirm individual pack CC0 or other terms.
+- **R049 [MakeHuman](https://github.com/makehumancommunity/makehuman)** — Human basemesh customization. candidate; verify. Code and output assets may differ.
+- **R050 [MPFB](https://github.com/makehumancommunity/mpfb2)** — Blender character morphing and rigging. candidate; verify. Verify code and base assets.
+- **R051 [VRM specification](https://github.com/vrm-c/vrm-specification)** — Humanoid bone maps, expressions and avatar metadata. candidate; verify. Avatar-specific permissions.
+- **R052 [CharacterStudio](https://github.com/M3-org/CharacterStudio)** — Parametric avatar assembly and glTF/VRM export. source reviewed. MIT code per upstream; check imported assets separately.
+- **R053 [CMU mocap](http://mocap.cs.cmu.edu/)** — Reference human motion clips. candidate; verify. Read terms before reuse; no automatic data download.
+- **R054 [Rhubarb Lip Sync](https://github.com/DanielSWolf/rhubarb-lip-sync)** — Offline dialogue mouth cue extraction. candidate; verify. Verify upstream.
+- **R055 [Whisper.cpp](https://github.com/ggml-org/whisper.cpp)** — Offline word/segment timing; model weights separate. candidate; verify. Check model and code license.
+- **R056 [Villevite](https://github.com/burghain/villevite)** — Road graphs, city layout and geometry nodes. source reviewed. Verify license, third-party models.
+- **R057 [BuildingNodes](https://github.com/Durman/BuildingNodes)** — Reusable building style and facade generation. source reviewed. Confirm upstream source and license.
+- **R058 [Kenney](https://kenney.nl/assets)** — Modular prop, city, vehicle sets. candidate; verify. Check each pack terms.
+- **R059 [Poly Haven](https://polyhaven.com/)** — HDRI, PBR material and environment assets. candidate; verify. Check asset license and API terms; manual download.
+- **R060 [ambientCG](https://ambientcg.com/)** — Material and texture library. candidate; verify. Check individual terms.
+- **R061 [OpenStreetMap](https://www.openstreetmap.org/copyright)** — Real-world layout inspiration or licensed map data. candidate; verify. ODbL obligations; no personal location data.
+- **R062 [BlenderGIS](https://github.com/domlysz/BlenderGIS)** — Terrain and geographic reference import. candidate; verify. Review provider restrictions.
+- **R063 [FastNoiseLite](https://github.com/Auburn/FastNoiseLite)** — Coherent textures and environment variation. candidate; verify. Verify upstream.
+- **R064 [OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO)** — Editorial continuity, shot ranges and audio sync. source reviewed. Verify upstream notices.
+- **R065 [OpenColorIO](https://github.com/AcademySoftwareFoundation/OpenColorIO)** — Consistent display transforms and scene-linear color. source reviewed. Verify upstream.
+- **R066 [OpenImageIO](https://github.com/AcademySoftwareFoundation/OpenImageIO)** — Render passes, image processing and inspection. source reviewed. Verify upstream.
+- **R067 [OpenEXR](https://github.com/AcademySoftwareFoundation/openexr)** — HDR multilayer image interchange. source reviewed. Verify upstream.
+- **R068 [Disney Partio](https://github.com/wdas/partio)** — Particle caching for effects. candidate; verify. Verify upstream.
+- **R069 [FFmpeg](https://github.com/FFmpeg/FFmpeg)** — Encode, mux, compare, inspect video and audio. candidate; verify. License depends on build options.
+- **R070 [OpenCV](https://github.com/opencv/opencv)** — Frame motion QA, optical flow and contour analysis. candidate; verify. Check upstream terms.
+- **R071 [OpenVDB](https://github.com/AcademySoftwareFoundation/openvdb)** — Sparse volume and effects data. candidate; verify. Verify upstream.
+- **R072 [Natron](https://github.com/NatronGitHub/Natron)** — Node-based offline compositing. candidate; verify. Verify upstream.
+- **R073 [Blender manual](https://docs.blender.org/manual/en/latest/)** — Versioned workflow documentation. candidate; verify. Reference only.
+- **R074 [Animation Mentor timing spacing](https://www.animationmentor.com/blog/tutorial-animate-with-timing-and-spacing-in-mind/)** — Contrast motion spacing; block then spline and refine. source reviewed. Link only, no transcript copying.
+- **R075 [Animation Mentor shot breakdown](https://www.animationmentor.com/blog/3d-shot-breakdown-cartoony-animation-with-torben-soettrup/)** — Use drawings and keys to solve the performance before polish. source reviewed. Link only.
+- **R076 [Animation Mentor polish](https://www.animationmentor.com/blog/tutorial-how-to-polish-your-animation/)** — Refine arcs, offsets, contact and details after blocking. source reviewed. Link only.
+- **R077 [Animation Mentor video resources](https://www.animationmentor.com/resources/webinars/)** — Professional workshops and production walkthroughs. source reviewed. Link only.
+- **R078 [Reference tutorial YouTube](https://www.youtube.com/watch?v=y1z8wGzszco)** — Act out and analyze the shot first. source reviewed. Link only; metadata reviewed, not full video.
+- **R079 [Blocking tutorial YouTube](https://www.youtube.com/watch?v=s4_VFz1Ppf4)** — Stepped poses and deliberate timing. source reviewed. Link only; metadata reviewed, not full video.
+- **R080 [Anime in Cycles](https://www.reddit.com/r/blender/comments/1qbx0b3)** — Temporal stability of shader effects; compare flicker and render cost. source reviewed. Community account, not verified benchmark.
+- **R081 [Hybrid cartoon shot](https://www.reddit.com/r/GreasePencil/comments/1olc27e)** — Model vehicle, rotoscope, draw character, paint background, composite. source reviewed. Community example; no artwork reuse permission inferred.
+- **R082 [Hybrid 2D/3D scene](https://www.reddit.com/r/blender/comments/qajvlb)** — Toon-shaded models and drawn lineart/backgrounds. source reviewed. Community example.
+- **R083 [Stylized procedural stone](https://www.reddit.com/r/blender/comments/1mmr45b)** — Procedural surfaces, lineart and grading. source reviewed. Community example.
+- **R084 [2D Blender workflow discussion](https://www.reddit.com/r/blender/comments/1kahe5a)** — Combine 3D rotations with hand-drawn strokes. source reviewed. Community example.
+- **R085 [Sketches to animation](https://www.reddit.com/r/animation/comments/1r8w1wj)** — Sketch before character poses and scene construction. source reviewed. Community example.
+- **R086 [Grease pencil painted backgrounds](https://www.reddit.com/r/blender/comments/fsbh34)** — Render geometry reference, paint over in Krita. source reviewed. Community example.
+- **R087 [Wan2.1](https://github.com/Wan-Video/Wan2.1)** — Local neural video research; separate from procedural-only workflow. source reviewed. Upstream model Apache 2.0 claim; verify all dependencies; weights not included.
+- **R088 [Deep sketch guided inbetweening](https://github.com/xiaoyu258/Inbetweening)** — Research on key drawings and line-guided interpolation. source reviewed. Training film dataset not released; verify weights/license.
+- **R089 [LayerInbetween](https://github.com/MarkMoHR/LayerInbetween)** — Stroke correspondence and occlusion-aware animation research. source reviewed. Requires additional neural dependencies; verify license.
+- **R090 [Animated Drawings](https://github.com/facebookresearch/AnimatedDrawings)** — Local sketch-to-rig approach; research only. candidate; verify. Check code, model weights and input rights.
+- **R091 [diffvg](https://github.com/BachiLi/diffvg)** — Differentiable vector graphics fitting. candidate; verify. Verify license and setup; optimization not magic.
+- **R092 [Infinigen](https://github.com/princeton-vl/infinigen)** — Procedural indoor and outdoor assets, room constraint solving and geometry nodes. source reviewed. BSD 3-Clause per project; inspect incorporated third-party materials.
+- **R093 [Infinigen Indoors paper](https://arxiv.org/abs/2406.11824)** — Study constraint-based furniture and room composition. source reviewed. Reference only; check paper and code terms separately.
+- **R094 [Infinigen 2.0 docs](https://infinigen.cs.princeton.edu/docs/latest/)** — Composable procedural generators; pin version and verify API. source reviewed. Reference only; alpha interface may change.
+- **R095 [Graphite](https://github.com/GraphiteEditor/Graphite)** — Procedural raster/vector artist-facing node graph. source reviewed. Check current dual licensing and maturity.
+- **R096 [Pixar stylization breakdown](https://renderman.pixar.com/stories/stylization-at-pixar)** — Study artistic render passes, stable outlines, hatching and drawn effects. source reviewed. Reference only; RenderMan not assumed open source.
+- **R097 [Coherent stylized silhouettes](https://doi.org/10.1145/1201775.882355)** — Research temporally stable line rendering. source reviewed. Bibliographic reference only.
+- **R098 [Reanimate](https://reanimate.readthedocs.io/en/stable/glue_tut/)** — Code-first composition of vector, raster and 3D layers. source reviewed. Reference only.

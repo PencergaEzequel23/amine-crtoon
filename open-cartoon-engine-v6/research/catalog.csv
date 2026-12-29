@@ -1,0 +1,99 @@
+id,category,name,url,evidence,use,license_note,repo,collect
+R001,studio,Pixar OpenUSD,https://github.com/PixarAnimationStudios/OpenUSD,source reviewed,"Persistent scene descriptions, asset variants, referenced sets and animation layers",Upstream TOST; inspect file-level notices,True,True
+R002,studio,Pixar OpenSubdiv,https://github.com/PixarAnimationStudios/OpenSubdiv,source reviewed,Smooth subdivision surfaces for deforming characters,Inspect current upstream TOST and notices,True,True
+R003,studio,Pixar technology libraries,https://www.pixar.com/technology-libraries,source reviewed,Map actual studio research and released technology,Reference only,False,False
+R004,studio,Blender Studio Vault,https://studio.blender.org/vault/,source reviewed,"Study shot files, lighting, rigs, assets, layout; access and license vary",Manual access and per-project terms,False,False
+R005,studio,Blender Studio animation workflow,https://studio.blender.org/tools/artist-guide/shot-production/animation,source reviewed,"Match blocking, rig updates, handoffs and shot checks",Reference only,False,False
+R006,studio,Blender Studio design principles,https://studio.blender.org/tools/overview/design-principles,source reviewed,"Asset and shot separation, versioning, editorial handoff",Reference only,False,False
+R007,studio,Blender Studio production file breakdown,https://studio.blender.org/blog/exploring-production-files/,source reviewed,"Hair guide meshes, linked shots, grease pencil FX, motion blur",Reference only,False,False
+R008,studio,Morevna Project,https://morevnaproject.org/,source reviewed,Open animated film source archives; learn real anime pipelines,Check each film and soundtrack license,False,False
+R009,studio,Morevna open anime demo,https://morevnaproject.org/anime/demo/,source reviewed,"Download editable visual production files; inspect timing, layers and assets",Visual sources CC BY 3.0 per page; music excluded,False,False
+R010,studio,Morevna software,https://morevnaproject.org/software/,source reviewed,Map their actual animation toolchain,Reference only,False,False
+R011,studio,Pepper and Carrot,https://www.peppercarrot.com/go/about/index.html,source reviewed,Layered illustration source and painting conventions,Artwork attribution and individual source terms,False,False
+R012,studio,Krita Morevna case study,https://krita.org/en/posts/2022/two-new-episodes-of-pepper-carrot-motion-comic-by-the-morevna-project/,source reviewed,"Painted assets, frame animation, motion comic workflow",Reference only,False,False
+R013,studio,Disney Animation open source,https://github.com/wdas,source reviewed,"Studio libraries for expressions, particles, textures",Per-repository terms; organization link only,False,False
+R014,studio,Blender Studio Tools,https://github.com/blender/blender-studio-tools,candidate; verify,Production asset libraries and shot organization,Verify repository and license,True,False
+R015,studio,CGWire Kitsu,https://github.com/cgwire/kitsu,candidate; verify,Production task and asset tracking,Verify upstream,True,False
+R016,studio,RenderChan,https://github.com/morevnaproject/RenderChan,candidate; verify,Dependency-based render scheduling,Verify upstream,True,False
+R017,2d,OpenToonz,https://github.com/opentoonz/opentoonz,source reviewed,"X-sheets, ink/paint, compositing, deformation and animation tools",Modified BSD for much of project; bundled components differ,True,True
+R018,2d,OpenToonz site,https://opentoonz.github.io/e/,source reviewed,Studio Ghibli-derived tool history and official resources,Reference only,False,False
+R019,2d,Synfig,https://github.com/synfig/synfig,source reviewed,"Vector morphs, bones, spline timing",GPLv3; retain notices,True,True
+R020,2d,Pencil2D,https://github.com/pencil2d/pencil,source reviewed,Hand-drawn exposure and raster/vector editing,Verify license at pinned commit,True,True
+R021,2d,Krita,https://github.com/KDE/krita,candidate; verify,"Painting, layered art, frame-by-frame animation",Check GPL and asset terms,True,False
+R022,2d,VTracer,https://github.com/visioncortex/vtracer,source reviewed,Convert authorized raster art to editable SVG contours,"Inspect code license, preserve input artwork license",True,True
+R023,2d,libigl,https://github.com/libigl/libigl,candidate; verify,"Mesh deformation, skinning, harmonic coordinates",Check core and optional modules,True,False
+R024,2d,libigl deformation tutorial,https://libigl.github.io/libigl/tutorial/,source reviewed,"BBW, direct delta mush, deformation constraints",Reference only,False,False
+R025,2d,Potrace,https://potrace.sourceforge.net/,candidate; verify,Monochrome contour tracing,Check GPL and distribution terms,False,False
+R026,2d,Paper.js,https://github.com/paperjs/paper.js,candidate; verify,Bezier curves and vector editing,Verify upstream,True,False
+R027,2d,SVG specification,https://www.w3.org/TR/SVG2/,candidate; verify,Interchange semantics and paths,Reference only,False,False
+R028,2d,CairoSVG,https://github.com/Kozea/CairoSVG,candidate; verify,Offline SVG rasterization,Verify upstream,True,False
+R029,2d,Lottie web,https://github.com/airbnb/lottie-web,candidate; verify,Reusable vector animation runtime; not full cinema engine,Verify upstream,True,False
+R030,2d,Skia,https://github.com/google/skia,candidate; verify,Path rendering and raster compositing,Check third-party notices,True,False
+R031,3d,Blender,https://github.com/blender/blender,candidate; verify,"Main authoring, rendering, modeling, simulation tool",GPL; check source and bundled licenses,True,False
+R032,3d,Goo Engine,https://github.com/dillongoostudios/goo-engine,source reviewed,NPR anime shading and studio-specific Eevee extensions,Blender-derived GPL; per-file terms,True,True
+R033,3d,Malt,https://github.com/bnpr/Malt,source reviewed,Programmable stylized rendering pipeline,Verify license and renderer compatibility,True,True
+R034,3d,RyShade,https://github.com/Foos-Blender-Archive/RyShade,source reviewed,Stylized character shader techniques,Inspect license before adoption,True,False
+R035,3d,NPR PBR experiments,https://github.com/LZJU-1/NPR-PBR,source reviewed,"Face shadow SDF, material ramps, rim and outlines",Research only until license verified,True,False
+R036,3d,MaterialX,https://github.com/AcademySoftwareFoundation/MaterialX,candidate; verify,Portable material graphs,Verify upstream,True,False
+R037,3d,Disney Ptex,https://github.com/wdas/ptex,candidate; verify,Per-face texture mapping,Verify upstream,True,False
+R038,3d,Disney SeExpr,https://github.com/wdas/SeExpr,candidate; verify,Artist-controlled expressions and procedural texture ideas,Verify upstream,True,False
+R039,3d,Godot,https://github.com/godotengine/godot,candidate; verify,"Real-time scenes, animation trees, offline capture",Verify upstream,True,False
+R040,3d,Three.js,https://github.com/mrdoob/three.js,candidate; verify,"Web local preview, glTF animation",Verify upstream,True,False
+R041,3d,glTF,https://github.com/KhronosGroup/glTF,candidate; verify,"Portable rigged assets, morph targets and animations",Verify code/spec and sample licenses,True,False
+R042,3d,Blender brushstroke tools,https://extensions.blender.org/add-ons/brushstroke-tools/,candidate; verify,Painterly NPR surface treatment,Check extension license and Blender version,False,False
+R043,motion,ozz-animation,https://github.com/guillaumeblanc/ozz-animation,source reviewed,Runtime skeletal sampling and blending,MIT per upstream; verify commit,True,True
+R044,motion,Mesh2Motion app,https://github.com/Mesh2Motion/mesh2motion-app,source reviewed,"Auto-rig interface, skeleton and authored clips",MIT code and CC0 art per project; verify each file,True,True
+R045,motion,Mesh2Motion source assets,https://github.com/Mesh2Motion/mesh2motion-assets,source reviewed,"Editable rigs, source Blender animations, actual authored movement",CC0 claim by parent project; review repo license and imported mocap,True,False
+R046,motion,Motion Matching,https://github.com/orangeduck/Motion-Matching,source reviewed,Select transitions by joint and trajectory features,"MIT code; data CC BY-NC-ND, do not auto-fetch dataset",True,False
+R047,motion,LaFAN1,https://github.com/ubisoft/ubisoft-laforge-animation-dataset,source reviewed,Study motion in-betweening research,CC BY-NC-ND data; manual review only,True,False
+R048,motion,Quaternius,https://quaternius.com/,candidate; verify,Reusable stylized models and animation packs,Confirm individual pack CC0 or other terms,False,False
+R049,motion,MakeHuman,https://github.com/makehumancommunity/makehuman,candidate; verify,Human basemesh customization,Code and output assets may differ,True,False
+R050,motion,MPFB,https://github.com/makehumancommunity/mpfb2,candidate; verify,Blender character morphing and rigging,Verify code and base assets,True,False
+R051,motion,VRM specification,https://github.com/vrm-c/vrm-specification,candidate; verify,"Humanoid bone maps, expressions and avatar metadata",Avatar-specific permissions,True,False
+R052,motion,CharacterStudio,https://github.com/M3-org/CharacterStudio,source reviewed,Parametric avatar assembly and glTF/VRM export,MIT code per upstream; check imported assets separately,True,False
+R053,motion,CMU mocap,http://mocap.cs.cmu.edu/,candidate; verify,Reference human motion clips,Read terms before reuse; no automatic data download,False,False
+R054,motion,Rhubarb Lip Sync,https://github.com/DanielSWolf/rhubarb-lip-sync,candidate; verify,Offline dialogue mouth cue extraction,Verify upstream,True,False
+R055,motion,Whisper.cpp,https://github.com/ggml-org/whisper.cpp,candidate; verify,Offline word/segment timing; model weights separate,Check model and code license,True,False
+R056,world,Villevite,https://github.com/burghain/villevite,source reviewed,"Road graphs, city layout and geometry nodes","Verify license, third-party models",True,True
+R057,world,BuildingNodes,https://github.com/Durman/BuildingNodes,source reviewed,Reusable building style and facade generation,Confirm upstream source and license,True,False
+R058,world,Kenney,https://kenney.nl/assets,candidate; verify,"Modular prop, city, vehicle sets",Check each pack terms,False,False
+R059,world,Poly Haven,https://polyhaven.com/,candidate; verify,"HDRI, PBR material and environment assets",Check asset license and API terms; manual download,False,False
+R060,world,ambientCG,https://ambientcg.com/,candidate; verify,Material and texture library,Check individual terms,False,False
+R061,world,OpenStreetMap,https://www.openstreetmap.org/copyright,candidate; verify,Real-world layout inspiration or licensed map data,ODbL obligations; no personal location data,False,False
+R062,world,BlenderGIS,https://github.com/domlysz/BlenderGIS,candidate; verify,Terrain and geographic reference import,Review provider restrictions,True,False
+R063,world,FastNoiseLite,https://github.com/Auburn/FastNoiseLite,candidate; verify,Coherent textures and environment variation,Verify upstream,True,False
+R064,post,OpenTimelineIO,https://github.com/AcademySoftwareFoundation/OpenTimelineIO,source reviewed,"Editorial continuity, shot ranges and audio sync",Verify upstream notices,True,True
+R065,post,OpenColorIO,https://github.com/AcademySoftwareFoundation/OpenColorIO,source reviewed,Consistent display transforms and scene-linear color,Verify upstream,True,True
+R066,post,OpenImageIO,https://github.com/AcademySoftwareFoundation/OpenImageIO,source reviewed,"Render passes, image processing and inspection",Verify upstream,True,True
+R067,post,OpenEXR,https://github.com/AcademySoftwareFoundation/openexr,source reviewed,HDR multilayer image interchange,Verify upstream,True,True
+R068,post,Disney Partio,https://github.com/wdas/partio,candidate; verify,Particle caching for effects,Verify upstream,True,False
+R069,post,FFmpeg,https://github.com/FFmpeg/FFmpeg,candidate; verify,"Encode, mux, compare, inspect video and audio",License depends on build options,True,False
+R070,post,OpenCV,https://github.com/opencv/opencv,candidate; verify,"Frame motion QA, optical flow and contour analysis",Check upstream terms,True,False
+R071,post,OpenVDB,https://github.com/AcademySoftwareFoundation/openvdb,candidate; verify,Sparse volume and effects data,Verify upstream,True,False
+R072,post,Natron,https://github.com/NatronGitHub/Natron,candidate; verify,Node-based offline compositing,Verify upstream,True,False
+R073,post,Blender manual,https://docs.blender.org/manual/en/latest/,candidate; verify,Versioned workflow documentation,Reference only,False,False
+R074,acting,Animation Mentor timing spacing,https://www.animationmentor.com/blog/tutorial-animate-with-timing-and-spacing-in-mind/,source reviewed,Contrast motion spacing; block then spline and refine,"Link only, no transcript copying",False,False
+R075,acting,Animation Mentor shot breakdown,https://www.animationmentor.com/blog/3d-shot-breakdown-cartoony-animation-with-torben-soettrup/,source reviewed,Use drawings and keys to solve the performance before polish,Link only,False,False
+R076,acting,Animation Mentor polish,https://www.animationmentor.com/blog/tutorial-how-to-polish-your-animation/,source reviewed,"Refine arcs, offsets, contact and details after blocking",Link only,False,False
+R077,acting,Animation Mentor video resources,https://www.animationmentor.com/resources/webinars/,source reviewed,Professional workshops and production walkthroughs,Link only,False,False
+R078,acting,Reference tutorial YouTube,https://www.youtube.com/watch?v=y1z8wGzszco,source reviewed,Act out and analyze the shot first,"Link only; metadata reviewed, not full video",False,False
+R079,acting,Blocking tutorial YouTube,https://www.youtube.com/watch?v=s4_VFz1Ppf4,source reviewed,Stepped poses and deliberate timing,"Link only; metadata reviewed, not full video",False,False
+R080,community,Anime in Cycles,https://www.reddit.com/r/blender/comments/1qbx0b3,source reviewed,Temporal stability of shader effects; compare flicker and render cost,"Community account, not verified benchmark",False,False
+R081,community,Hybrid cartoon shot,https://www.reddit.com/r/GreasePencil/comments/1olc27e,source reviewed,"Model vehicle, rotoscope, draw character, paint background, composite",Community example; no artwork reuse permission inferred,False,False
+R082,community,Hybrid 2D/3D scene,https://www.reddit.com/r/blender/comments/qajvlb,source reviewed,Toon-shaded models and drawn lineart/backgrounds,Community example,False,False
+R083,community,Stylized procedural stone,https://www.reddit.com/r/blender/comments/1mmr45b,source reviewed,"Procedural surfaces, lineart and grading",Community example,False,False
+R084,community,2D Blender workflow discussion,https://www.reddit.com/r/blender/comments/1kahe5a,source reviewed,Combine 3D rotations with hand-drawn strokes,Community example,False,False
+R085,community,Sketches to animation,https://www.reddit.com/r/animation/comments/1r8w1wj,source reviewed,Sketch before character poses and scene construction,Community example,False,False
+R086,community,Grease pencil painted backgrounds,https://www.reddit.com/r/blender/comments/fsbh34,source reviewed,"Render geometry reference, paint over in Krita",Community example,False,False
+R087,neural-optional,Wan2.1,https://github.com/Wan-Video/Wan2.1,source reviewed,Local neural video research; separate from procedural-only workflow,Upstream model Apache 2.0 claim; verify all dependencies; weights not included,True,False
+R088,neural-optional,Deep sketch guided inbetweening,https://github.com/xiaoyu258/Inbetweening,source reviewed,Research on key drawings and line-guided interpolation,Training film dataset not released; verify weights/license,True,False
+R089,neural-optional,LayerInbetween,https://github.com/MarkMoHR/LayerInbetween,source reviewed,Stroke correspondence and occlusion-aware animation research,Requires additional neural dependencies; verify license,True,False
+R090,neural-optional,Animated Drawings,https://github.com/facebookresearch/AnimatedDrawings,candidate; verify,Local sketch-to-rig approach; research only,"Check code, model weights and input rights",True,False
+R091,neural-optional,diffvg,https://github.com/BachiLi/diffvg,candidate; verify,Differentiable vector graphics fitting,Verify license and setup; optimization not magic,True,False
+R092,world,Infinigen,https://github.com/princeton-vl/infinigen,source reviewed,"Procedural indoor and outdoor assets, room constraint solving and geometry nodes",BSD 3-Clause per project; inspect incorporated third-party materials,True,True
+R093,world,Infinigen Indoors paper,https://arxiv.org/abs/2406.11824,source reviewed,Study constraint-based furniture and room composition,Reference only; check paper and code terms separately,False,False
+R094,world,Infinigen 2.0 docs,https://infinigen.cs.princeton.edu/docs/latest/,source reviewed,Composable procedural generators; pin version and verify API,Reference only; alpha interface may change,False,False
+R095,2d,Graphite,https://github.com/GraphiteEditor/Graphite,source reviewed,Procedural raster/vector artist-facing node graph,Check current dual licensing and maturity,True,True
+R096,3d,Pixar stylization breakdown,https://renderman.pixar.com/stories/stylization-at-pixar,source reviewed,"Study artistic render passes, stable outlines, hatching and drawn effects",Reference only; RenderMan not assumed open source,False,False
+R097,3d,Coherent stylized silhouettes,https://doi.org/10.1145/1201775.882355,source reviewed,Research temporally stable line rendering,Bibliographic reference only,False,False
+R098,2d,Reanimate,https://reanimate.readthedocs.io/en/stable/glue_tut/,source reviewed,"Code-first composition of vector, raster and 3D layers",Reference only,False,False
